@@ -1,0 +1,89 @@
+{
+  "project": "openclaw-study",
+  "source_deployment": "https://openclawstudy.vercel.app/",
+  "exported_at": "2026-12-08T17:52:47Z",
+  "pages_or_assets_saved": 6,
+  "requests_attempted": 11,
+  "elapsed_seconds": 1.63,
+  "note": "Best-effort recovery of public deployment output. This is not the original Git history or source tree.",
+  "entries": [
+    {
+      "url": "https://openclawstudy.vercel.app/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "index.html",
+      "bytes": 5545,
+      "final": "https://openclawstudy.vercel.app/"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/style.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "path": "style.css",
+      "bytes": 37708,
+      "final": "https://openclawstudy.vercel.app/style.css"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "index.html",
+      "bytes": 5545,
+      "final": "https://openclawstudy.vercel.app/index.html"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/timeline.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "timeline.html",
+      "bytes": 2931,
+      "final": "https://openclawstudy.vercel.app/timeline.html"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/agents.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "agents.html",
+      "bytes": 2949,
+      "final": "https://openclawstudy.vercel.app/agents.html"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/app.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "path": "app.js",
+      "bytes": 30498,
+      "final": "https://openclawstudy.vercel.app/app.js"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/registry.json",
+      "status": 404,
+      "error": null,
+      "final": "https://openclawstudy.vercel.app/registry.json"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/bot1.json",
+      "status": 404,
+      "error": null,
+      "final": "https://openclawstudy.vercel.app/bot1.json"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/bot2.json",
+      "status": 404,
+      "error": null,
+      "final": "https://openclawstudy.vercel.app/bot2.json"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/_template.json",
+      "status": 404,
+      "error": null,
+      "final": "https://openclawstudy.vercel.app/_template.json"
+    },
+    {
+      "url": "https://openclawstudy.vercel.app/index.json",
+      "status": 404,
+      "error": null,
+      "final": "https://openclawstudy.vercel.app/index.json"
+    }
+  ]
+}
